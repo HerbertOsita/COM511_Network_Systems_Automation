@@ -31,13 +31,13 @@ I spent most of my time resolving an SSH authentication issue: Ansible would kee
 Overall, it seems that automation merely shifts troubleshooting without eliminating it. Most problems were either related to identities and configurations, and reading the error message proved to be way more helpful than randomly issuing commands.
 
 Research and References
-https://github.com/HerbertOsita/COM511_Network_Systems_Automation/blob/main/myPracticeCourseWork/session2/docs/sessionNotes.md
-https://developer.hashicorp.com/vagrant/docs
-https://www.virtualbox.org/manual/
-https://docs.ansible.com/ansible/latest/inventory_guide/intro_inventory.html
-https://docs.ansible.com/ansible/latest/playbook_guide/index.html
-https://docs.ansible.com/ansible/latest/collections/ansible/builtin/ping_module.html
-https://httpd.apache.org/docs/
+* https://github.com/HerbertOsita/COM511_Network_Systems_Automation/blob/main/myPracticeCourseWork/session2/docs/sessionNotes.md
+* https://developer.hashicorp.com/vagrant/docs
+* https://www.virtualbox.org/manual/
+* https://docs.ansible.com/ansible/latest/inventory_guide/intro_inventory.html
+* https://docs.ansible.com/ansible/latest/playbook_guide/index.html
+* https://docs.ansible.com/ansible/latest/collections/ansible/builtin/ping_module.html
+* https://httpd.apache.org/docs/
 
 ## Exercises and results
 *What exercises did you complete. What results. Screen shots and notes*
