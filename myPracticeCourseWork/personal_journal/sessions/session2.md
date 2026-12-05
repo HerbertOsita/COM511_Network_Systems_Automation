@@ -40,7 +40,8 @@ Research and References
 * https://httpd.apache.org/docs/
 
 ## Exercises and results
-*What exercises did you complete. What results. Screen shots and notes*
+The virtual network was established, and I connected to the controller using vagrant ssh ansible_controller. Then I tested my connection to each host:
+
 
 
 
