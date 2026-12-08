@@ -40,7 +40,35 @@ Research and References
 * https://httpd.apache.org/docs/
 
 ## Exercises and results
+Exercise 2.1 and 2.2 - Virtual Machine and SSH conection.
 The virtual network was established, and I connected to the controller using vagrant ssh ansible_controller. Then I tested my connection to each host:
+
+ssh admin@192.168.56.10
+ssh admin@192.168.56.20
+ssh admin@192.168.56.30
+
+Conclusion: all three devices recognized the admin account, showing that both the host and login details were correct before I even considered Ansible.
+
+Exercise 2.3 - Testing Ansible Connectivity
+The first ping test didn’t work since Ansible was using the incorrect SSH username. I fixed the inventory:
+
+[controllers]
+ansible_controller ansible_host=192.168.56.10
+
+[ubuntu_hosts]
+ubuntu_1 ansible_host=192.168.56.20
+
+[rocky_hosts]
+rocky_1 ansible_host=192.168.56.30
+
+[all:vars]
+ansible_user=admin
+
+
+
+
+
+
 
 
 
