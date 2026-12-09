@@ -64,6 +64,9 @@ rocky_1 ansible_host=192.168.56.30
 [all:vars]
 ansible_user=admin
 
+and re-ran:
+ansible -i inventory.ini all -m ping -u admin -k
+Results: All 3 hosts returned SUCCESS with “ping”: “pong”. There were some python interpreter discovery warnings but no problems.
 
 
 
